@@ -33,7 +33,7 @@ Which faction should get a new elite unit next?
 Vote now on the Tactical Legend app!
 
 
-
+<img width="1024" height="1536" alt="generate a tactical -comic-strip" src="https://github.com/user-attachments/assets/aae4de35-5d6e-4bc3-865c-e153ebcfa6c8" />
 
 
 
